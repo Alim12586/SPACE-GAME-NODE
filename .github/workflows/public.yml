@@ -1,0 +1,16 @@
+            - adı: npm-versions
+  # Tam olarak belirtilen commit'e veya versiyona sabitleyebilirsiniz.
+  # kullanımlar: yakubique/npm-versions@e73acdbc6488150e38727a1db47c8671ec1cca0e
+  kullanımlar: yakubique/npm-versions@v1.2
+  ile:
+    # NPM paketinin adı
+    paket:
+    # Kayıt URL'si (varsayılan: "https://registry.npmjs.org")
+    kayıt: # isteğe bağlı, varsayılan https://registry.npmjs.org'dur
+    # Sürümleri yayın tarihine göre sırala ["ASC", "DESC"] (varsayılan :"ASC")
+    sortVersions: # isteğe bağlı, varsayılan ASC'dir
+    # Sözlü olun
+    hata ayıklama: # isteğe bağlı, varsayılanı yanlıştır
+    # Döndürülen değerlere yayın tarihi ekleyin
+    ayrıntılar: # isteğe bağlı
+          
